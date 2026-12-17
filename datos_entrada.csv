@@ -1,0 +1,6 @@
+id_registro,nombre_completo,email,fecha_alta,monto,estado,observaciones
+1,Lucía Gómez,lucia.gomez@mail.com,2026-03-15,45000,activo,Renovación anual al día
+2, ,correo-sin-arroba,2026-99-01,-1200,desconocido,"  Reclamo urgente  "
+1,Lucía Gómez,lucia.gomez@mail.com,2026-03-15,45000,activo,Duplicado intencional
+4,Martín Pérez,martin.perez@mail.com,2026-04-10,82500,pendiente,"=1+1"
+5,Sofía Ruiz,sofia.ruiz@empresa.org,2026-05-02,19500.50,cancelado,"  Alta verificada "
